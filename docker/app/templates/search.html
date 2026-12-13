@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head><title>Search -- Palimpsest Retail</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Search products</h1>
+  <form method="get">
+    <input name="q" value="{{ q }}">
+    <button type="submit">Search</button>
+  </form>
+  {% if error %}<p style="color: #900;">Database error: {{ error }}</p>{% endif %}
+  <ul>
+    {% for r in rows %}
+    <li>{{ r[1] }} -- {{ r[2] }}</li>
+    {% endfor %}
+  </ul>
+  <p><a href="/">Back</a></p>
+</body>
+</html>

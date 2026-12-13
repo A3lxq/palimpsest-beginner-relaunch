@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head><title>Login -- Palimpsest Retail</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Account Login</h1>
+  {% if error %}<p style="color: #900;">{{ error }}</p>{% endif %}
+  {% if user %}
+    <div style="border: 1px solid #999; padding: 1em; margin: 1em 0; background: #f6f6f6;">
+      <p>Welcome, {{ user.username }}.</p>
+      {% if login_flag %}<p>Flag: {{ login_flag }}</p>{% endif %}
+      {% if user.notes %}<p>{{ user.notes }}</p>{% endif %}
+    </div>
+  {% endif %}
+  <form method="post">
+    <label>Username <input name="username"></label><br>
+    <label>Password <input name="password" type="password"></label><br>
+    <button type="submit">Log in</button>
+  </form>
+  <p><a href="/">Back</a></p>
+</body>
+</html>

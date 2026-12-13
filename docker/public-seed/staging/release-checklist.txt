@@ -1,0 +1,9 @@
+Build Two pre-launch checklist (internal, not meant to be public)
+------------------------------------------------------------------
+[x] Point DNS at the new app servers
+[x] Migrate product catalog
+[ ] Remove this checklist from the webroot before go-live
+[ ] Review the invoice download feature for path handling
+[ ] Rotate the deploy account's SSH password (still the 2019 one)
+
+Flag: FLAG1_PLACEHOLDER

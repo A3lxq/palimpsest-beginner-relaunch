@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head><title>Palimpsest Retail -- Build Two</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Palimpsest Retail</h1>
+  <p><em>Relaunched. Properly this time. (That's what the last one said too.)</em></p>
+  <h2>Products</h2>
+  <ul>
+    {% for p in products %}
+    <li>{{ p[1] }} -- ${{ p[2] }}</li>
+    {% endfor %}
+  </ul>
+  <p>
+    <a href="/search">Search products</a> |
+    <a href="/login">Account login</a> |
+    <a href="/invoice">Invoices</a> |
+    <a href="/changelog">Changelog</a>
+  </p>
+</body>
+</html>

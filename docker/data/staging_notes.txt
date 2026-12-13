@@ -1,0 +1,8 @@
+Staging notes (not meant to be reachable from the invoices page)
+------------------------------------------------------------------
+Whoever wires up the invoice download feature: it resolves file
+paths directly off the request, no sanitization. Don't point it
+anywhere near /opt -- the deploy credentials file is still sitting
+there from the last migration and nobody's moved it since.
+
+Flag: FLAG5_PLACEHOLDER

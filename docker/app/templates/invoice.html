@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<head><title>Invoices -- Palimpsest Retail</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Invoices</h1>
+  <p>Download an invoice by filename:</p>
+  <ul>
+    {% for f in files %}
+    <li><a href="/invoice?file={{ f }}">{{ f }}</a></li>
+    {% endfor %}
+  </ul>
+  <p><a href="/">Back</a></p>
+</body>
+</html>

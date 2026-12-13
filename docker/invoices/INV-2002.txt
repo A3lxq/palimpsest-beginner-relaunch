@@ -1,0 +1,4 @@
+Palimpsest Retail -- Invoice INV-2002
+Item: Palimpsest Tote Bag v2
+Amount: $13.00
+Status: Paid

@@ -1,0 +1,4 @@
+Palimpsest Retail -- Invoice INV-2001
+Item: Driftwood Desk Lamp v2
+Amount: $26.00
+Status: Paid
